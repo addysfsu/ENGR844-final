@@ -1,4 +1,4 @@
-FreeRTOS Implementation of EMR Tablet
+FreeRTOS Implementation of EMR Tablet firmware
 target MCU: STM32L476RGTx
 fork from patchouli(gitlab)
 Author: Addy
